@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5ef">
+  <meta name="description" content="一杯のコーヒーと、心ほどける時間。Koharu Cafeは、季節のおやつと自家製トーストを楽しめる架空のカフェです。">
+  <title>Koharu Cafe | 一杯のコーヒーと、心ほどける時間。</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#top">Koharu <i>Cafe</i><span>.</span></a>
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden>メニュー <span aria-hidden="true"></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="メインナビゲーション">
+        <a href="#concept">コンセプト</a>
+        <a href="#menu">メニュー</a>
+        <a href="#space">店内</a>
+        <a class="nav-visit" href="#visit">店舗情報 <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-photo" src="./assets/hero.webp" alt="" fetchpriority="high">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-label">COFFEE &amp; SEASONAL TABLE</p>
+          <h1 id="hero-title">Koharu <i>Cafe</i></h1>
+          <p class="hero-tagline">一杯のコーヒーと、心ほどける時間。</p>
+          <a class="button hero-button" href="#menu">メニューを見る <span aria-hidden="true">↗</span></a>
+        </div>
+        <a class="hero-scroll" href="#concept"><span aria-hidden="true">↓</span> <span lang="en">SCROLL</span></a>
+      </div>
+    </section>
+
+    <section class="section concept container" id="concept" aria-labelledby="concept-title">
+      <figure class="concept-photo" data-reveal>
+        <img src="./assets/concept.webp" alt="ケトルからドリッパーに湯を注ぐ様子" loading="lazy">
+      </figure>
+      <div class="concept-copy" data-reveal>
+        <p class="eyebrow">OUR CONCEPT</p>
+        <h2 id="concept-title">いつもの日に、<br>小春日和のような<wbr><span class="phrase">ひと息を。</span></h2>
+        <p>豆の香りがふわりと立ちのぼるハンドドリップと、旬の素材でつくるおやつ。Koharu Cafeは、そんな一杯とひと皿を、ゆっくり味わうための場所です。</p>
+        <p>読みかけの本を開く朝も、大切な人と語らう午後も。どうぞ、ご自分のペースでお過ごしください。</p>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">FROM OUR KITCHEN</p>
+          <h2 class="display-title" id="menu-title" lang="en">The <i>Menu</i></h2>
+          <p>コーヒーと、季節を味わうひと皿。</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card" data-reveal>
+            <img src="./assets/latte.webp" alt="カフェラテにミルクを注いで模様を描く様子" loading="lazy">
+            <div class="menu-caption"><p class="eyebrow">COFFEE</p><h3>カフェラテ <span>¥620</span></h3><p>香ばしいエスプレッソに、ふんわりと甘いスチームミルク。</p></div>
+          </article>
+          <article class="menu-card" data-reveal>
+            <img src="./assets/cake.webp" alt="皿に盛りつけたチーズケーキ" loading="lazy">
+            <div class="menu-caption"><p class="eyebrow">SWEETS</p><h3>自家製チーズケーキ <span>¥680</span></h3><p>なめらかな口どけのケーキに、季節の果実を添えて。</p></div>
+          </article>
+          <article class="menu-card" data-reveal>
+            <img src="./assets/toast.webp" alt="ブルーベリーとバナナを添えたトースト" loading="lazy">
+            <div class="menu-caption"><p class="eyebrow">LIGHT MEAL</p><h3>季節のフルーツトースト <span>¥880</span></h3><p>香ばしいトーストに、旬の果物とはちみつをひと匙。</p></div>
+          </article>
+        </div>
+        <div class="menu-more" data-reveal>
+          <details>
+            <summary>ドリンク・フードの一覧 <span aria-hidden="true"></span></summary>
+            <div class="menu-list">
+              <div><h3>ドリンク</h3><dl><dt>ハンドドリップコーヒー</dt><dd>¥550</dd><dt>カフェラテ</dt><dd>¥620</dd><dt>アールグレイ</dt><dd>¥580</dd><dt>自家製レモンスカッシュ</dt><dd>¥650</dd></dl></div>
+              <div><h3>フード・スイーツ</h3><dl><dt>バタートースト</dt><dd>¥520</dd><dt>自家製チーズケーキ</dt><dd>¥680</dd><dt>季節のフルーツトースト</dt><dd>¥880</dd></dl></div>
+            </div>
+          </details>
+          <p class="fine-print">表示価格はすべて税込です。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section space container" id="space" aria-labelledby="space-title">
+      <div class="space-copy" data-reveal>
+        <div>
+          <p class="eyebrow">THE SPACE</p>
+          <h2 id="space-title">木のぬくもり、午後の光。</h2>
+        </div>
+        <p>窓辺に差し込むやわらかな光と、使い込むほどに味わいを増す木の家具。ひとりでも、誰かと一緒でも、肩の力を抜いて過ごせる空間です。</p>
+      </div>
+      <div class="space-gallery" data-reveal>
+        <img src="./assets/interior.webp" alt="木の家具や観葉植物を配したカフェの店内" loading="lazy">
+        <img src="./assets/detail.webp" alt="木のテーブルに並ぶ二杯のカフェラテ" loading="lazy">
+      </div>
+    </section>
+
+    <section class="section visit-section" id="visit" aria-labelledby="visit-title">
+      <div class="container visit-grid" data-reveal>
+        <div>
+          <p class="eyebrow">HOURS &amp; LOCATION</p>
+          <h2 class="display-title" id="visit-title" lang="en">Visit <i>Us</i></h2>
+          <p class="visit-notice">Koharu Cafeは架空の店舗です。<br>以下はサンプルの店舗情報です。</p>
+        </div>
+        <dl class="visit-details">
+          <dt>営業時間</dt><dd>10:00〜18:00 <small>（L.O. 17:30）</small></dd>
+          <dt>定休日</dt><dd>水曜日</dd>
+          <dt>所在地</dt><dd>東京都小春区ひだまり町 1-2-3 <small>（架空の住所）</small></dd>
+          <dt>席数</dt><dd>18席 <small>（カウンター・テーブル席）</small></dd>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><a class="wordmark" href="#top">Koharu <i>Cafe</i><span>.</span></a><p>架空のカフェのサンプルサイト</p></div>
+      <a class="back-top" href="#top">ページの先頭へ <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
